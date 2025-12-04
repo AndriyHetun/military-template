@@ -12,18 +12,13 @@ import lombok.AllArgsConstructor;
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-public class  Warehouse {
+public class Warehouse {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    // Назва складу (наприклад, "Склад №3", "Головний РЕБ")
-    private String name;
-
-    // Фізична адреса або місце розташування
-    private String locationAddress;
-
-    // Максимальна місткість (опціонально, може бути Integer)
-    private Integer capacityLimit;
+    private String name;                // Назва складу
+    private String locationAddress;     // Адреса
+    private Integer capacityLimit;      // Максимальна місткість (опціонально)
 }
